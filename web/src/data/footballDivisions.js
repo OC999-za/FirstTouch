@@ -1,0 +1,16 @@
+export const FOOTBALL_DIVISIONS = [
+  "ABC Motsepe League",
+  "Hollywoodbets Super League",
+  "Men's Regional League",
+  "Gauteng Development League",
+  "SAFA Regional Local Football Associations Leagues",
+  "National League of Excellence",
+  "SAFA Developmental Tournaments",
+  "DSTV Diski Challenge",
+  "Super Cup",
+  "SAB Youth Tournaments",
+  "KZN Development League",
+  "Western Cape Youth Leagues",
+  "LFA Local Leagues",
+  "SAFA Regional Leagues",
+];

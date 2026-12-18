@@ -1,0 +1,107 @@
+export const mockPlayers = [
+  {
+    id: 1,
+    name: "Sipho Dlamini",
+    position: "Forward",
+    age: 19,
+    team: "First Touch Academy",
+    location: "Johannesburg",
+    rating: 87,
+    status: "Recommended",
+    availability: "Available",
+    priority: "High",
+    matchScore: 92,
+    bio: "Fast attacking player with strong finishing ability, good movement, and consistent match impact.",
+    reason: "Strong finishing, pace, and consistent match impact.",
+    notes: "Excellent attacking output and recruiter fit.",
+    strengths: ["Finishing", "Pace", "Positioning", "Composure"],
+    metrics: [
+      { label: "Finishing", value: 91 },
+      { label: "Pace", value: 88 },
+      { label: "Passing", value: 74 },
+      { label: "Physicality", value: 80 },
+    ],
+  },
+  {
+    id: 2,
+    name: "Liam Jacobs",
+    position: "Midfielder",
+    age: 20,
+    team: "First Touch Academy",
+    location: "Cape Town",
+    rating: 82,
+    status: "Shortlisted",
+    availability: "Available",
+    priority: "High",
+    matchScore: 84,
+    bio: "Creative midfielder with strong passing range, tactical awareness, and ball control.",
+    reason: "Excellent passing range and tactical awareness.",
+    notes: "Strong creative midfielder. Needs further match review.",
+    strengths: ["Passing", "Vision", "Ball Control"],
+    metrics: [
+      { label: "Passing", value: 88 },
+      { label: "Vision", value: 86 },
+      { label: "Defending", value: 70 },
+      { label: "Physicality", value: 76 },
+    ],
+  },
+  {
+    id: 3,
+    name: "Thabo Mokoena",
+    position: "Defender",
+    age: 18,
+    team: "First Touch Academy",
+    location: "Johannesburg",
+    rating: 79,
+    status: "Available",
+    availability: "Available",
+    priority: "Medium",
+    matchScore: 78,
+    bio: "Reliable defender with strong tackling, marking, and physical presence.",
+    reason:
+      "Strong defensive profile and good long-term development potential.",
+    notes: "Worth monitoring over the next few matches.",
+    strengths: ["Tackling", "Strength", "Marking"],
+    metrics: [
+      { label: "Tackling", value: 84 },
+      { label: "Marking", value: 81 },
+      { label: "Passing", value: 68 },
+      { label: "Physicality", value: 86 },
+    ],
+  },
+  {
+    id: 4,
+    name: "Aiden Naidoo",
+    position: "Goalkeeper",
+    age: 21,
+    team: "First Touch Academy",
+    location: "Durban",
+    rating: 84,
+    status: "Available",
+    availability: "Available",
+    priority: "Medium",
+    matchScore: 86,
+    bio: "Goalkeeper with good shot-stopping, distribution, and composure under pressure.",
+    reason: "High save rate and strong distribution accuracy.",
+    notes: "Good goalkeeper option for development pipeline.",
+    strengths: ["Shot Stopping", "Distribution", "Composure"],
+    metrics: [
+      { label: "Shot Stopping", value: 89 },
+      { label: "Distribution", value: 82 },
+      { label: "Positioning", value: 85 },
+      { label: "Communication", value: 78 },
+    ],
+  },
+];
+
+export const recommendedPlayers = mockPlayers.filter(
+  (player) => player.status === "Recommended" || player.matchScore >= 84,
+);
+
+export const shortlistedPlayers = mockPlayers.filter(
+  (player) => player.status === "Shortlisted" || player.priority === "High",
+);
+
+export const publicRankings = [...mockPlayers].sort(
+  (a, b) => b.rating - a.rating,
+);
