@@ -82,4 +82,12 @@ docker-compose.yml
 
 Built by **Team 56** for the Informatics third-year project (IFM03A3) at the University of Johannesburg, 2026.
 
+A four-person university group project:
+
+- Keitumetse Hlahane ([Keitumain](https://github.com/Keitumain))
+- Bradley Mamogobo ([Bradley-mams](https://github.com/Bradley-mams))
+- Bradley Thutse
+- Njabulo Zwane ([Inno2580](https://github.com/Inno2580))
+
+
 This repository is a portfolio copy of the project. Sample data and user uploads have been removed.
