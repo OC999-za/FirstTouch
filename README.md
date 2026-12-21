@@ -1,5 +1,7 @@
 # FirstTouch: Football Talent Recruitment System
 
+Youtube video presentation: [Presentation](https://youtu.be/PdiPkezGX6g)
+
 FirstTouch connects young football players, their coaches, and recruiters. Coaches record matches, training, and per-player performance. The system turns that data into player ratings, development tracking, and team recommendations. Recruiters use it to discover, shortlist, and transfer players.
 
 It is a full-stack system with three clients sharing one REST API:
